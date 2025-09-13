@@ -1,0 +1,1 @@
+# 2.-laboratorijas-darbs--1uzd.
